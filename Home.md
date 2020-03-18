@@ -8,3 +8,5 @@ Welcome to the tekwebuad_1800016018 wiki!
 - Versi : 
 - jenis sistem :sistem operasi 64-Bit, prosesor berbasis X64
 - Brand : Asus
+
+![1](https://user-images.githubusercontent.com/62320775/76928260-8a12bb80-6913-11ea-8e9c-f1ee47325099.JPG)
