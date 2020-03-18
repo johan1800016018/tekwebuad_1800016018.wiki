@@ -9,4 +9,10 @@ Welcome to the tekwebuad_1800016018 wiki!
 - jenis sistem :sistem operasi 64-Bit, prosesor berbasis X64
 - Brand : Asus
 
+3. langkah-langkah instalisasi NodeJs !
+1. Download NodeJs instaler di https://nodejs.org/download/
+2. kemudian instal file yang sudah di download 
+3. setelah instal NodeJs kemudian restars komputer anda agar terinstal secara sempurna
+4. untuk mengetahui apakah NodeJs sudah terinstal secara sempurna, buka CMD dan ketik Node -v dan npm -v
+
 ![1](https://user-images.githubusercontent.com/62320775/76928260-8a12bb80-6913-11ea-8e9c-f1ee47325099.JPG)
