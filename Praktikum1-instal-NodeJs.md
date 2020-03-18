@@ -10,7 +10,7 @@ Welcome to the tekwebuad_1800016018 wiki!
 - Brand : Asus
 
 3. langkah-langkah instalisasi NodeJs !
-1. Download NodeJs instaler di https://nodejs.org/download/
+1. Download NodeJs instaler di https://nodejs.org
 2. kemudian instal file yang sudah di download 
 3. setelah instal NodeJs kemudian restars komputer anda agar terinstal secara sempurna
 4. untuk mengetahui apakah NodeJs sudah terinstal secara sempurna, buka CMD dan ketik Node -v dan npm -v
