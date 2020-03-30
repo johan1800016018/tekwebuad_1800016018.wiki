@@ -45,5 +45,15 @@ _____________________________________________________________________
 
 ![image](https://user-images.githubusercontent.com/62320775/77935843-35404f00-72dc-11ea-82f5-5a7497e41637.png)
 9. setelah project anda selesai upload ke Github dengan bantuan Git bash here, caranya sebagai berikut ini
+ Ini adalah langkah - langkah untuk upload folder projek yang telah kita buat sebelumnya :
+
+    git init
+    git status
+    git add .
+    git status
+    git commit -m "tekweb1800016036"
+    git push -u origin master
+    git clone 
+    git push --force origin master
 
 
