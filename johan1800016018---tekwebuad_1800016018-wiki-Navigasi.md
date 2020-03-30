@@ -53,7 +53,7 @@ _____________________________________________________________________
     git status
     git commit -m "tekweb1800016036"
     git push -u origin master
-    git clone 
+    git clone https://github.com/johan1800016018/tekwebuad_1800016018.git
     git push --force origin master
 
 
