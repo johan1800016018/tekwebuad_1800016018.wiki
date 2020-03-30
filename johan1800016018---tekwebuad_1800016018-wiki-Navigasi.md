@@ -1,7 +1,8 @@
 ### Membuat Navigasi
 
-1. buka project anda kemudian tambahkan link dengan nama Home dan Student
+1. buka project anda kemudian tambahkan link dengan nama Home dan Student, kosongkan isi linknya .
 
+![hu 1](https://user-images.githubusercontent.com/62320775/77921765-63b52e80-72ca-11ea-9bcb-3cefb6d327fc.JPG)
 
 2. kemudian buka folder project anda klik kanan dan jalankan git bash here (saya mengunakan windows) sebelumnya instal terlebih dahulu app git nya.kemudian masukan perintah seperti berikut ini untuk membuat halaman baru bernama home dan student.
 
