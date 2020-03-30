@@ -41,4 +41,9 @@ _____________________________________________________________________
 
 ![navigation](https://user-images.githubusercontent.com/62320775/77923262-61ec6a80-72cc-11ea-8200-57bbf81719d4.JPG)
 
+8. kemudian buat page teacher langkahnya sama seperti membuat page home dan student, hasilnya seperti berikut
+
+![image](https://user-images.githubusercontent.com/62320775/77935843-35404f00-72dc-11ea-82f5-5a7497e41637.png)
+9. setelah project anda selesai upload ke Github dengan bantuan Git bash here, caranya sebagai berikut ini
+
 
