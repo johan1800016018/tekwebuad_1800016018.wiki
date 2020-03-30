@@ -1,6 +1,6 @@
 ### Membuat Navigasi
 
-1.buka project anda kemudian tambahkan link dengan nama Home dan Student
+1. buka project anda kemudian tambahkan link dengan nama Home dan Student
 
 
 2. kemudian buka folder project anda klik kanan dan jalankan git bash here (saya mengunakan windows) sebelumnya instal terlebih dahulu app git nya.kemudian masukan perintah seperti berikut ini untuk membuat halaman baru bernama home dan student.
@@ -17,9 +17,12 @@
 5. setelah itu buka app-modulerouting.ts, tambahkan syntax berikut ini
 ______________________________________________________________________
 import { HomeComponent } from ‘./pages/home/home.component’;
+
 import { StudentComponent } from ‘./pages/student/student.component’;
+
 { path : ‘home’,
 Component : HomeComponent; },
+
 { path : ‘student,
 Component : StudentComponent; }
 _____________________________________________________________________
